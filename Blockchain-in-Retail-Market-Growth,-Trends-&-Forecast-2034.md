@@ -60,7 +60,18 @@ South American retailers are gradually exploring blockchain applications to addr
 
 Competitive Landscape
 
-The blockchain in retail market features a diverse ecosystem of technology providers, blockchain developers, cloud service companies, and retail solutions vendors. Market participants focus on innovation, strategic partnerships, and product development to strengthen their competitive positions.
+The blockchain in retail market features a diverse ecosystem of technology providers, blockchain developers, cloud service companies, and retail solutions vendors.
+
+IBM
+AWS
+Oracle
+Microsoft
+SAP
+Bitfury
+Sofocle
+Cegeka
+BitPay
+BigchainDB
 
 Future Outlook
 
